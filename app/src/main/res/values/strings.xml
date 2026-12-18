@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Punjabi Lens</string>
+    <string name="service_desc">Shows a magnifying glass that reads the text under it aloud in Punjabi.</string>
+</resources>
